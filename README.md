@@ -14,7 +14,7 @@ The sample client retrieves the run for the workflow it created, then checks the
 
 Use Python 3.12 and three Bash terminals on Linux, macOS or Windows with WSL. Ports `8000` and `8001` must be available. The sample client includes the local demo key.
 
-You’ll need [integrateflow.zip](https://github.com/Gunkev/integrateflow/releases/download/v2.0.0/integrateflow.zip) and extract the archive. Open the `integrateflow` folder.. Check **Releases → v2.0.0 → Assets** for the download. Extract it and open the folder containing `app.py`, `receiver.py` and `demo.py` in all three terminals.
+Download [integrateflow.zip](https://github.com/Gunkev/integrateflow/releases/download/v2.0.0/integrateflow.zip) and extract the archive. Open the `integrateflow` folder containing `app.py`, `receiver.py` and `demo.py` in all three terminals.
 
 ### Terminal 1 - Start the API
 
